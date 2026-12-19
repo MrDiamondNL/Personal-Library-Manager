@@ -13,7 +13,7 @@ const port = 5000;
 let activeDb = "library";
 
 app.use(cors({
-    origin: process.env.ORIGIN_URL || "http://localhost:5173" ,
+    origin: process.env.ORIGIN_URL || "http://localhost:5173" || "https://reliable-mooncake-20962f.netlify.app",
     methods: ['GET', 'POST', 'PUT', 'DELETE'],
     allowedHeaders: ['Content-Type', 'Authorization', 'X-custom-token'],
     credentials: true
